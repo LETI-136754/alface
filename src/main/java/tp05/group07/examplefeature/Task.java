@@ -1,4 +1,4 @@
-package tp05.07.examplefeature;
+package tp05.group07.examplefeature;
 
 import jakarta.persistence.*;
 import org.jspecify.annotations.Nullable;

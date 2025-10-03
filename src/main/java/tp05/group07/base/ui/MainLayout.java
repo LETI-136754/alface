@@ -1,4 +1,4 @@
-package tp05.07.base.ui;
+package tp05.group07.base.ui;
 
 import com.vaadin.flow.component.applayout.AppLayout;
 import com.vaadin.flow.component.html.Div;

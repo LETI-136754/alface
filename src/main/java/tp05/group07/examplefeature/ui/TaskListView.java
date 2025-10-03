@@ -1,8 +1,8 @@
-package tp05.07.examplefeature.ui;
+package tp05.group07.examplefeature.ui;
 
-import tp05.07.base.ui.component.ViewToolbar;
-import tp05.07.examplefeature.Task;
-import tp05.07.examplefeature.TaskService;
+import tp05.group07.base.ui.component.ViewToolbar;
+import tp05.group07.examplefeature.Task;
+import tp05.group07.examplefeature.TaskService;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
 import com.vaadin.flow.component.datepicker.DatePicker;

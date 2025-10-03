@@ -1,4 +1,4 @@
-package tp05.07.examplefeature;
+package tp05.group07.examplefeature;
 
 import org.jspecify.annotations.Nullable;
 import org.springframework.data.domain.Pageable;

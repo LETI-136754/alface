@@ -12,7 +12,7 @@
  * </p>
  */
 @NullMarked
-package tp05.07.examplefeature;
+package tp05.group07.examplefeature;
 // TODO Remove this package once you have added real features
 
 import org.jspecify.annotations.NullMarked;

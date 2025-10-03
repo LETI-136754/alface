@@ -1,4 +1,4 @@
-package tp05.07;
+package tp05.group07;
 
 import com.vaadin.flow.component.page.AppShellConfigurator;
 import com.vaadin.flow.theme.Theme;

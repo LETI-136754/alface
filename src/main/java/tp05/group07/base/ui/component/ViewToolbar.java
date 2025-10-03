@@ -1,4 +1,4 @@
-package tp05.07.base.ui.component;
+package tp05.group07.base.ui.component;
 
 import com.vaadin.flow.component.Component;
 import com.vaadin.flow.component.Composite;
