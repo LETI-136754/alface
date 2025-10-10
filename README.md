@@ -2,6 +2,11 @@
 
 - [ ] TODO Replace or update this README with instructions relevant to your application
 
+## Authors SE
+
+First
+
+LEI-99371 Pedro Angelino
 ## Project Structure
 
 The sources of your Alface have the following structure:
